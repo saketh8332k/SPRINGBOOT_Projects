@@ -1,0 +1,19 @@
+project: Student details CRUD operations.
+
+Tech Stack: Spring Boot, Postman, MySQL
+
+API's:(REST Endpoints)
+	1.Get All students : localhost:8080/students
+	2.based on roll no: localhost:8080/student/"id"
+	3. create student: localhost:8080/student/add
+	4. update student details: localhost:8080/student/update/"id"
+	5. Delete student based on id/roll no: localhost:8080/student/delete/"id"
+
+Dependencies:
+	
+	1.Spring data JPA --  framework that simplifies data access in Java applications by providing a high-level abstraction over the Java Persistence API (JPA)
+	2.MySQL connector -- connecting to MySQL db.
+	3.dev tools -- no need to restart after changes made, automatically server reloads when changes saved.
+	4.spring web -- for adding spring REST API's
+
+*JPA is a specification, a set of interfaces and guidelines for Object-Relational Mapping (ORM). Hibernate and EclipseLink are popular implementations (providers) of the JPA specification.
