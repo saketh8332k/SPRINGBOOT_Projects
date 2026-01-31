@@ -4,10 +4,10 @@ Tech Stack: Spring Boot, Postman, MySQL
 
 API's:(REST Endpoints)
 	1.Get All students : localhost:8080/students
-	2.based on roll no: localhost:8080/student/"id"
-	3. create student: localhost:8080/student/add
-	4. update student details: localhost:8080/student/update/"id"
-	5. Delete student based on id/roll no: localhost:8080/student/delete/"id"
+	2.based on roll no: localhost:8080/students/"id"
+	3. create student: localhost:8080/students/add
+	4. update student details: localhost:8080/students/update/"id"
+	5. Delete student based on id/roll no: localhost:8080/students/delete/"id"
 
 Dependencies:
 	
